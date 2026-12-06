@@ -14,15 +14,21 @@
 
 ---
 
-## Welcome Early Testers
+## Welcome Early Testers — Quick Start Guide
 
-Thank you for trying out **CampusPulse**! Everything runs **100% locally on your phone or browser** — no accounts on remote servers, no ads, and no tracking.
+Everything runs **100% locally on your device** — no remote servers, no ads, and no tracking.
 
-### How to Try in 30 Seconds
+### Android APK (`CampusPulse-v2.4.0.apk` · `12 MB`)
+1. [**Download the APK**](https://github.com/pulsehub-studio/campuspulse/releases/latest/download/CampusPulse-v2.4.0.apk) and tap it to open.
+2. If Android asks, allow **"Install unknown apps"** once for your browser/Files app *(if Play Protect prompts for an unrecognized developer, tap **More details → Install anyway**)*.
+3. Open **CampusPulse** → **Create Account** → set your **Safe Target %** (`75%` default).
+4. Tap **Timetable Builder** to add your subjects, weekdays (`Mon–Sat`), and optional timings *(or add mid-semester **Prior Baseline** totals under **Subjects → Edit**)*.
+5. On **Home**, mark daily attendance cleanly with **`P · Present`**, **`A · Absent`**, **`Off · Cancelled`**, **`⇄ Swap`**, and **`+ Extra`**.
 
-- **On Android:** Download [**`CampusPulse-v2.4.0.apk`**](https://github.com/pulsehub-studio/campuspulse/releases/latest/download/CampusPulse-v2.4.0.apk), tap to install *(allow "Install unknown apps" once if prompted)*, and create your local profile.
-- **On iPhone 15+ / Safari:** Open [**pulsehub-studio.github.io/campuspulse**](https://pulsehub-studio.github.io/campuspulse/) in **Safari** → tap **Share** → **Add to Home Screen** for full-screen offline app experience.
-- **On Laptop / Chrome:** Open [**the Web App**](https://pulsehub-studio.github.io/campuspulse/) or install via Chrome's **Install App** icon in the address bar.
+[**Read the Full Step-by-Step APK & PWA Guide →**](https://github.com/pulsehub-studio/campuspulse#android-apk-installation--user-guide-v240)
+
+### iPhone 15+ & Desktop (No APK Needed)
+- Open [**pulsehub-studio.github.io/campuspulse**](https://pulsehub-studio.github.io/campuspulse/) in **Safari** → tap **Share** → **Add to Home Screen** (installs full-screen offline).
 
 ---
 
@@ -30,13 +36,13 @@ Thank you for trying out **CampusPulse**! Everything runs **100% locally on your
 
 | App | Version | Highlights | Links |
 | --- | --- | --- | --- |
-| **CampusPulse** | `v2.4.0` | Quick `P · A · Off` attendance, Class Swap (`⇄`), Extra Class, Prior Baseline %, Safe-to-Skip calculator, Manual Timetable Builder + Mon–Sat Weekly Grid, Holiday sync, Offline CSV export & In-App Updates | [Download APK](https://github.com/pulsehub-studio/campuspulse/releases/latest/download/CampusPulse-v2.4.0.apk) · [Live PWA](https://pulsehub-studio.github.io/campuspulse/) · [App Portal](https://pulsehub-studio.github.io/campuspulse/apps/) |
+| **CampusPulse** | `v2.4.0` | Quick `P · A · Off` attendance, Class Swap (`⇄`), Extra Class, Prior Baseline %, Safe-to-Skip calculator, Manual Timetable Builder + Mon–Sat Weekly Grid, Holiday sync, CSV export & In-App Updates | [Download APK](https://github.com/pulsehub-studio/campuspulse/releases/latest/download/CampusPulse-v2.4.0.apk) · [Full Guide](https://github.com/pulsehub-studio/campuspulse#android-apk-installation--user-guide-v240) · [Live PWA](https://pulsehub-studio.github.io/campuspulse/) |
 
 ---
 
 ### Send Trial Feedback
 
-Spotted a bug, UI glitch, or feature idea during your trial?  
+Spotted a bug or have a suggestion?  
 - [**Report a Bug or Share Feedback**](https://github.com/pulsehub-studio/campuspulse/issues/new/choose)
 - [**View All Releases & SHA-256 Checksums**](https://github.com/pulsehub-studio/campuspulse/releases)
 
