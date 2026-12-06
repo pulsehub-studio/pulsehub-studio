@@ -17,7 +17,7 @@
 
 | App | Latest Version | Platforms | Downloads & Links |
 | --- | --- | --- | --- |
-| **CampusPulse** — Smart Attendance & Timetable Tracker | `v2.3.0` | Android 7.0+ APK · iPhone 15+ PWA · Desktop | [Direct APK](https://github.com/premjitchoudhury8-art/campuspulse/releases/latest/download/CampusPulse-v2.3.0.apk) · [Live PWA](https://premjitchoudhury8-art.github.io/campuspulse/) · [Releases](https://github.com/premjitchoudhury8-art/campuspulse/releases) |
+| **CampusPulse** — Smart Attendance & Timetable Tracker | `v2.4.0` | Android 7.0+ APK · iPhone 15+ PWA · Desktop | [Direct APK](https://github.com/premjitchoudhury8-art/campuspulse/releases/latest/download/CampusPulse-v2.4.0.apk) · [Live PWA](https://premjitchoudhury8-art.github.io/campuspulse/) · [Releases](https://github.com/premjitchoudhury8-art/campuspulse/releases) |
 
 *More APKs and offline tools coming soon under the **PulseHub** catalog.*
 
@@ -30,8 +30,8 @@
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
-![ML Kit OCR](https://img.shields.io/badge/ML%20Kit%20OCR-4285F4?style=flat-square&logo=google&logoColor=white)
-![Gemini Vision](https://img.shields.io/badge/Gemini%20Vision-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 ---
 
