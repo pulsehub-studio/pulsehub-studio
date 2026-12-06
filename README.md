@@ -5,9 +5,9 @@
 **Independent Mobile & Web Utility Studio**  
 *Minimal, offline-first Android APKs & installable Progressive Web Apps*
 
-[![PulseHub App Storefront](https://img.shields.io/badge/PulseHub-App%20Directory-4F46E5?style=for-the-badge)](https://premjitchoudhury8-art.github.io/campuspulse/apps/)
-[![Download Latest APK](https://img.shields.io/badge/Download-Latest%20APK-10B981?style=for-the-badge&logo=android&logoColor=white)](https://github.com/premjitchoudhury8-art/campuspulse/releases/latest)
-[![Launch Live PWA](https://img.shields.io/badge/Launch-Live%20Web%20App-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://premjitchoudhury8-art.github.io/campuspulse/)
+[![PulseHub App Storefront](https://img.shields.io/badge/PulseHub-App%20Directory-4F46E5?style=for-the-badge)](https://pulsehub-studio.github.io/campuspulse/apps/)
+[![Download Latest APK](https://img.shields.io/badge/Download-Latest%20APK-10B981?style=for-the-badge&logo=android&logoColor=white)](https://github.com/pulsehub-studio/campuspulse/releases/latest)
+[![Launch Live PWA](https://img.shields.io/badge/Launch-Live%20Web%20App-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pulsehub-studio.github.io/campuspulse/)
 
 </div>
 
@@ -17,7 +17,7 @@
 
 | App | Latest Version | Platforms | Downloads & Links |
 | --- | --- | --- | --- |
-| **CampusPulse** — Smart Attendance & Timetable Tracker | `v2.4.0` | Android 7.0+ APK · iPhone 15+ PWA · Desktop | [Direct APK](https://github.com/premjitchoudhury8-art/campuspulse/releases/latest/download/CampusPulse-v2.4.0.apk) · [Live PWA](https://premjitchoudhury8-art.github.io/campuspulse/) · [Releases](https://github.com/premjitchoudhury8-art/campuspulse/releases) |
+| **CampusPulse** — Smart Attendance & Timetable Tracker | `v2.4.0` | Android 7.0+ APK · iPhone 15+ PWA · Desktop | [Direct APK](https://github.com/pulsehub-studio/campuspulse/releases/latest/download/CampusPulse-v2.4.0.apk) · [Live PWA](https://pulsehub-studio.github.io/campuspulse/) · [Releases](https://github.com/pulsehub-studio/campuspulse/releases) |
 
 *More APKs and offline tools coming soon under the **PulseHub** catalog.*
 
@@ -37,6 +37,6 @@
 
 ### Support & Releases
 
-- Browse all releases and SHA-256 checksums on [**PulseHub Releases**](https://github.com/premjitchoudhury8-art/campuspulse/releases).
-- Report bugs or suggest new tools via [**GitHub Issues**](https://github.com/premjitchoudhury8-art/campuspulse/issues).
+- Browse all releases and SHA-256 checksums on [**PulseHub Releases**](https://github.com/pulsehub-studio/campuspulse/releases).
+- Report bugs or suggest new tools via [**GitHub Issues**](https://github.com/pulsehub-studio/campuspulse/issues).
 - *Developer attribution and contact details are embedded directly inside every packaged APK and standalone web bundle.*
