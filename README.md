@@ -1,33 +1,42 @@
-# Hi there, I'm Premjit Choudhury
+<div align="center">
 
-Independent software developer building minimal, reliable **mobile & web applications** focused on everyday student workflows, offline-first utility, and clean UI design.
+# PulseHub
 
----
+**Independent Mobile & Web Utility Studio**  
+*Minimal, offline-first Android APKs & installable Progressive Web Apps*
 
-### Featured Project
+[![PulseHub App Storefront](https://img.shields.io/badge/PulseHub-App%20Directory-4F46E5?style=for-the-badge)](https://premjitchoudhury8-art.github.io/campuspulse/apps/)
+[![Download Latest APK](https://img.shields.io/badge/Download-Latest%20APK-10B981?style=for-the-badge&logo=android&logoColor=white)](https://github.com/premjitchoudhury8-art/campuspulse/releases/latest)
+[![Launch Live PWA](https://img.shields.io/badge/Launch-Live%20Web%20App-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://premjitchoudhury8-art.github.io/campuspulse/)
 
-#### [**CampusPulse**](https://github.com/premjitchoudhury8-art/campuspulse) — Smart Attendance & Timetable Tracker (`v2.2.0`)
-A universal college attendance & timetable companion built for students across all streams — available as a **native Android APK** and an **offline-ready iOS 15+ / Desktop PWA**.
-
-- [**Open Live Web App / PWA**](https://premjitchoudhury8-art.github.io/campuspulse/)
-- [**Download Latest Android APK (`v2.2.0`)**](https://github.com/premjitchoudhury8-art/campuspulse/releases/latest/download/CampusPulse-v2.2.0.apk)
-- **Highlights:** `P / A / Off` quick daily tracking, one-tap Class Swap & Extra Class logging, offline Google ML Kit OCR + optional Gemini Vision timetable scanner, Mon–Sat Weekly Grid, prior baseline support, and site-managed in-app APK updates.
+</div>
 
 ---
 
-### Tech Stack
+### Published Apps
+
+| App | Latest Version | Platforms | Downloads & Links |
+| --- | --- | --- | --- |
+| **CampusPulse** — Smart Attendance & Timetable Tracker | `v2.3.0` | Android 7.0+ APK · iPhone 15+ PWA · Desktop | [Direct APK](https://github.com/premjitchoudhury8-art/campuspulse/releases/latest/download/CampusPulse-v2.3.0.apk) · [Live PWA](https://premjitchoudhury8-art.github.io/campuspulse/) · [Releases](https://github.com/premjitchoudhury8-art/campuspulse/releases) |
+
+*More APKs and offline tools coming soon under the **PulseHub** catalog.*
+
+---
+
+### Core Stack
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![ML Kit OCR](https://img.shields.io/badge/ML%20Kit%20OCR-4285F4?style=flat-square&logo=google&logoColor=white)
+![Gemini Vision](https://img.shields.io/badge/Gemini%20Vision-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
 ---
 
-### Contact
+### Support & Releases
 
-- **Email:** [pconline.in@gmail.com](mailto:pconline.in@gmail.com)
-- **Releases & Downloads:** [github.com/premjitchoudhury8-art/campuspulse/releases](https://github.com/premjitchoudhury8-art/campuspulse/releases)
+- Browse all releases and SHA-256 checksums on [**PulseHub Releases**](https://github.com/premjitchoudhury8-art/campuspulse/releases).
+- Report bugs or suggest new tools via [**GitHub Issues**](https://github.com/premjitchoudhury8-art/campuspulse/issues).
+- *Developer attribution and contact details are embedded directly inside every packaged APK and standalone web bundle.*
