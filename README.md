@@ -7,7 +7,7 @@
 **Minimal, Offline-First Apps Built for Everyday Productivity**
 
 [![Try CampusPulse Web App (iPhone & Desktop)](https://img.shields.io/badge/Try%20Live%20Web%20App-PWA%20(iOS%20%2F%20Desktop)-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pulsehub-studio.github.io/campuspulse/)
-[![Download Android APK v2.4.0](https://img.shields.io/badge/Download%20Android%20APK-v2.4.0%20(12%20MB)-10B981?style=for-the-badge&logo=android&logoColor=white)](https://github.com/pulsehub-studio/campuspulse/releases/latest/download/CampusPulse-v2.4.0.apk)
+[![Download Android APK v2.5.0](https://img.shields.io/badge/Download%20Android%20APK-v2.5.0%20(12%20MB)-10B981?style=for-the-badge&logo=android&logoColor=white)](https://github.com/pulsehub-studio/campuspulse/releases/latest/download/CampusPulse-v2.5.0.apk)
 [![Open PulseHub App Portal](https://img.shields.io/badge/PulseHub-App%20Portal-0EA5E9?style=for-the-badge)](https://pulsehub-studio.github.io/campuspulse/apps/)
 
 </div>
@@ -18,14 +18,15 @@
 
 Everything runs **100% locally on your device** — no remote servers, no ads, and no tracking.
 
-### Android APK (`CampusPulse-v2.4.0.apk` · `12 MB`)
-1. [**Download the APK**](https://github.com/pulsehub-studio/campuspulse/releases/latest/download/CampusPulse-v2.4.0.apk) and tap it to open.
+### Android APK (`CampusPulse-v2.5.0.apk` · `12 MB`)
+1. [**Download the APK**](https://github.com/pulsehub-studio/campuspulse/releases/latest/download/CampusPulse-v2.5.0.apk) and tap it to open.
 2. If Android asks, allow **"Install unknown apps"** once for your browser/Files app *(if Play Protect prompts for an unrecognized developer, tap **More details → Install anyway**)*.
 3. Open **CampusPulse** → **Create Account** → set your **Safe Target %** (`75%` default).
 4. Tap **Timetable Builder** to add your subjects, weekdays (`Mon–Sat`), and optional timings *(or add mid-semester **Prior Baseline** totals under **Subjects → Edit**)*.
 5. On **Home**, mark daily attendance cleanly with **`P · Present`**, **`A · Absent`**, **`Off · Cancelled`**, **`⇄ Swap`**, and **`+ Extra`**.
+6. Under **Profile → App Record & Data**, use **Export / Import Record** to share subject schedules with friends or restore backups across devices.
 
-[**Read the Full Step-by-Step APK & PWA Guide →**](https://github.com/pulsehub-studio/campuspulse#android-apk-installation--user-guide-v240)
+[**Read the Full Step-by-Step APK & PWA Guide →**](https://github.com/pulsehub-studio/campuspulse#android-apk-installation--user-guide-v250)
 
 ### iPhone 15+ & Desktop (No APK Needed)
 - Open [**pulsehub-studio.github.io/campuspulse**](https://pulsehub-studio.github.io/campuspulse/) in **Safari** → tap **Share** → **Add to Home Screen** (installs full-screen offline).
@@ -36,7 +37,7 @@ Everything runs **100% locally on your device** — no remote servers, no ads, a
 
 | App | Version | Highlights | Links |
 | --- | --- | --- | --- |
-| **CampusPulse** | `v2.4.0` | Quick `P · A · Off` attendance, Class Swap (`⇄`), Extra Class, Prior Baseline %, Safe-to-Skip calculator, Manual Timetable Builder + Mon–Sat Weekly Grid, Holiday sync, CSV export & In-App Updates | [Download APK](https://github.com/pulsehub-studio/campuspulse/releases/latest/download/CampusPulse-v2.4.0.apk) · [Full Guide](https://github.com/pulsehub-studio/campuspulse#android-apk-installation--user-guide-v240) · [Live PWA](https://pulsehub-studio.github.io/campuspulse/) |
+| **CampusPulse** | `v2.5.0` | Quick `P · A · Off` attendance, Class Swap (`⇄`), Extra Class, Prior Baseline %, Safe-to-Skip calculator, Manual Timetable Builder + Mon–Sat Weekly Grid, Portable App Record Export/Import & In-App Updates | [Download APK](https://github.com/pulsehub-studio/campuspulse/releases/latest/download/CampusPulse-v2.5.0.apk) · [Full Guide](https://github.com/pulsehub-studio/campuspulse#android-apk-installation--user-guide-v250) · [Live PWA](https://pulsehub-studio.github.io/campuspulse/) |
 
 ---
 
