@@ -37,7 +37,7 @@ Everything runs **100% locally on your device** — no remote servers, no ads, a
 
 | App | Version | Highlights | Links |
 | --- | --- | --- | --- |
-| **CampusPulse** | `v2.6.0` | Quick `P · A · Off` attendance, Class Swap (`⇄`), Extra Class, Prior Baseline %, Safe-to-Skip calculator, Manual Timetable Builder + Mon–Sat Weekly Grid, Portable App Record Export/Import & Safe Browser Updates | [Download APK](https://github.com/pulsehub-studio/campuspulse/releases/latest/download/CampusPulse-v2.6.0.apk) · [Full Guide](https://github.com/pulsehub-studio/campuspulse#android-apk-installation--user-guide-v260) · [Live PWA](https://pulsehub-studio.github.io/campuspulse/) |
+| **CampusPulse** | `v2.6.0` | Quick `P · A · Off` attendance, Class Swap (`⇄`), Extra Class, Prior Baseline %, Safe-to-Skip calculator, Manual Timetable Builder + Mon–Sat Weekly Grid, Portable App Record Export/Import & Safe Browser Updates | [Download APK](https://github.com/pulsehub-studio/campuspulse/releases/latest/download/CampusPulse-v2.6.0.apk) · [User Guide PDF](https://pulsehub-studio.github.io/campuspulse/CampusPulse-User-Guide-v2.6.0.pdf) · [Full Guide](https://github.com/pulsehub-studio/campuspulse#android-apk-installation--user-guide-v260) · [Live PWA](https://pulsehub-studio.github.io/campuspulse/) |
 
 ---
 
