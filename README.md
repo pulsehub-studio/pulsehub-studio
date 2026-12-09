@@ -7,7 +7,7 @@
 **Minimal, Offline-First Apps Built for Everyday Productivity**
 
 [![Try CampusPulse Web App (iPhone & Desktop)](https://img.shields.io/badge/Try%20Live%20Web%20App-PWA%20(iOS%20%2F%20Desktop)-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pulsehub-studio.github.io/campuspulse/)
-[![Download Android APK v2.8.0](https://img.shields.io/badge/Download%20Android%20APK-v2.8.0%20(1.5%20MB)-10B981?style=for-the-badge&logo=android&logoColor=white)](https://github.com/pulsehub-studio/campuspulse/releases/latest/download/CampusPulse-v2.8.0.apk)
+[![Download Android APK v2.8.1](https://img.shields.io/badge/Download%20Android%20APK-v2.8.1%20(1.5%20MB)-10B981?style=for-the-badge&logo=android&logoColor=white)](https://github.com/pulsehub-studio/campuspulse/releases/latest/download/CampusPulse-v2.8.1.apk)
 [![Open PulseHub App Portal](https://img.shields.io/badge/PulseHub-App%20Portal-0EA5E9?style=for-the-badge)](https://pulsehub-studio.github.io/campuspulse/apps/)
 
 </div>
@@ -18,15 +18,15 @@
 
 Everything tracks seamlessly with **one cloud login across APK & Web** plus full offline classroom support and zero ads.
 
-### Android APK (`CampusPulse-v2.8.0.apk` · `1.5 MB`)
-1. [**Download the APK**](https://github.com/pulsehub-studio/campuspulse/releases/latest/download/CampusPulse-v2.8.0.apk) and tap it to open *(R8-shrunk, release-signed, HTTPS-only, `INTERNET` permission only, buttery-smooth swipeable tabs)*.
+### Android APK (`CampusPulse-v2.8.1.apk` · `1.5 MB`)
+1. [**Download the APK**](https://github.com/pulsehub-studio/campuspulse/releases/latest/download/CampusPulse-v2.8.1.apk) and tap it to open *(R8-shrunk, release-signed, HTTPS-only, `INTERNET` permission only, buttery-smooth swipeable tabs)*.
 2. If Android asks, allow **"Install unknown apps"** once for your browser/Files app *(updates directly over `v2.6.0`/`v2.7.0` with no data loss)*.
 3. Open **CampusPulse** → **Create Account** *(or **Sign In** with the same Email & Password on APK & Web)*.
 4. Tap **Timetable Builder** to add your subjects, weekdays (`Mon–Sat`), and optional timings *(or add mid-semester **Prior Baseline** totals under **Subjects → Edit**)*.
 5. On **Home**, mark daily attendance cleanly with **`P · Present`**, **`A · Absent`**, **`Off · Cancelled`**, **`⇄ Swap`**, and **`+ Extra`**.
 6. Your subjects & attendance sync automatically via **Profile → Cloud Account Sync** *(and you can still share schedules with classmates via **Export / Import Record**)*.
 
-[**Read the Full Step-by-Step APK & PWA Guide →**](https://github.com/pulsehub-studio/campuspulse#android-apk-installation--user-guide-v280)
+[**Read the Full Step-by-Step APK & PWA Guide →**](https://github.com/pulsehub-studio/campuspulse#android-apk-installation--user-guide-v281)
 
 ### iPhone 15+ & Desktop (No APK Needed)
 - Open [**pulsehub-studio.github.io/campuspulse**](https://pulsehub-studio.github.io/campuspulse/) in **Safari** → tap **Share** → **Add to Home Screen** (installs full-screen offline).
@@ -37,7 +37,7 @@ Everything tracks seamlessly with **one cloud login across APK & Web** plus full
 
 | App | Version | Highlights | Links |
 | --- | --- | --- | --- |
-| **CampusPulse** | `v2.8.0` | One cloud login & automatic multi-device sync (APK ↔ Web), buttery-smooth swipeable tabs, `P · A · Off` tracking, Class Swap (`⇄`), Extra Class, Prior Baseline %, Safe-to-Skip calculator, Manual Timetable Builder & Offline Support | [Download APK](https://github.com/pulsehub-studio/campuspulse/releases/latest/download/CampusPulse-v2.8.0.apk) · [User Guide PDF](https://pulsehub-studio.github.io/campuspulse/CampusPulse-User-Guide-v2.8.0.pdf) · [Full Guide](https://github.com/pulsehub-studio/campuspulse#android-apk-installation--user-guide-v280) · [Live PWA](https://pulsehub-studio.github.io/campuspulse/) |
+| **CampusPulse** | `v2.8.1` | One cloud login & automatic multi-device sync (APK ↔ Web), buttery-smooth swipeable tabs, `P · A · Off` tracking, Class Swap (`⇄`), Extra Class, Prior Baseline %, Safe-to-Skip calculator, Manual Timetable Builder & Offline Support | [Download APK](https://github.com/pulsehub-studio/campuspulse/releases/latest/download/CampusPulse-v2.8.1.apk) · [User Guide PDF](https://pulsehub-studio.github.io/campuspulse/CampusPulse-User-Guide-v2.8.0.pdf) · [Full Guide](https://github.com/pulsehub-studio/campuspulse#android-apk-installation--user-guide-v281) · [Live PWA](https://pulsehub-studio.github.io/campuspulse/) |
 
 ---
 
